@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover" />
+  <meta name="theme-color" content="#41454e" />
+  <meta name="description" content="一方树脂里的露天矿坑。近看挖掘、装车与运输，旋转探索每一层岩石。" />
+  <title>矿坑的一天 · 微缩世界</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='16' fill='%232e3b38'/%3E%3Cpath d='M13 26h29l6 13H20z' fill='%23e6ae48'/%3E%3Ccircle cx='23' cy='44' r='5' fill='%23f8eee0'/%3E%3Ccircle cx='44' cy='44' r='5' fill='%23f8eee0'/%3E%3C/svg%3E" />
+  <script type="module" crossorigin src="./assets/index-B0j2iHC2.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C5x-qCmZ.css">
+</head>
+<body>
+  <main id="app">
+    <div id="scene" role="img" aria-label="可交互的三维矿坑微缩模型：挖掘机装矿，三辆运输车循环作业"></div>
+    <header class="masthead">
+      <a class="brand" href="#" title="返回默认作业视角" aria-label="微缩世界，返回默认作业视角"><span class="brand-mark">◈</span><span>微缩世界<span class="brand-en">MINIATURE WORLDS</span></span></a>
+      <div class="edition"><span class="edition-line"></span>树脂里的风景</div>
+    </header>
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow">一方天地，照常运转</p>
+      <h1 id="title">矿坑的一天<span>THE QUARRY</span></h1>
+      <p class="description">岩层深处，挖斗缓缓落下。<br />一车碎石，开始了向上的旅程。</p>
+      <span class="live-label"><i></i><span id="operation-label">矿区作业中</span></span>
+    </section>
+    <div class="scene-caption"><span class="caption-line"></span>露天矿坑 · 地层切片<span class="caption-small">砂岩 / 矿脉 / 午后微光</span></div>
+    <aside class="vehicle-card" hidden>
+      <div class="card-top"><span id="selected-name">运输车 01</span><button id="close-detail" class="icon-button" aria-label="退出跟随">×</button></div>
+      <p id="selected-state">正在装矿</p><div class="cargo-track"><div id="cargo-fill"></div></div><small id="cargo-label">载重 0%</small>
+    </aside>
+    <footer class="bottom-bar">
+      <div class="gesture-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 0 1 14-4m2 8a8 8 0 0 1-14 4M18 2v5h-5M6 22v-5h5"/></svg><span class="desktop-hint">拖动旋转 · 滚轮缩放 · 点按车辆跟随</span><span class="touch-hint">单指旋转 · 双指缩放 · 点按车辆跟随</span></div>
+      <nav class="controls" aria-label="场景控制">
+        <button id="pause" aria-label="暂停作业" aria-pressed="false"><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg><svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7z"/></svg><span>暂停</span></button>
+        <button id="speed" aria-label="切换作业速度">1×<span>速度</span></button>
+        <span class="control-divider"></span>
+        <button id="reset" aria-label="恢复全景"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6M20 14v6h-6M4 4l6 6m10 10-6-6M14 4h6v6M10 20H4v-6"/></svg><span>全景</span></button>
+      </nav>
+    </footer>
+    <div id="loading"><span class="loading-mark">◈</span><p>正在打开这一方天地…</p></div>
+    <div id="error" hidden><h2>暂时无法打开 3D 场景</h2><p>请使用支持 WebGL 2 的新版浏览器，并开启硬件加速。</p><button onclick="location.reload()">重新打开</button></div>
+  </main>
+</body>
+</html>
